@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Page 3 of 4: Projects - at least 2 projects with short descriptions -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Hamza Ghafoor in robotics, AI and Linux.">
+  <title>Projects | Hamza Ghafoor</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="HG logo">
+        <span>Hamza Ghafoor<small>robotics · ai · linux</small></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow reveal">projects</p>
+        <h1 class="reveal delay-1">Things I have <span class="accent">built</span></h1>
+        <p class="reveal delay-2">Course and lab projects from my BS Robotics &amp; AI programme.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid grid-3">
+
+        <!-- Project 1: this Linux Fundamentals project -->
+        <article class="card project reveal">
+          <img src="images/project-cloud.svg" alt="Diagram of the website running in Docker on an AWS EC2 server behind a security group" width="480" height="270">
+          <div class="project-body">
+            <h3>Hardened Portfolio Website on AWS</h3>
+            <p>Linux Fundamentals semester project. This website runs in an nginx Docker container on an Ubuntu EC2 server.</p>
+            <ul>
+              <li>Docker image <code>mysite:1.0</code> built from <code>nginx:alpine</code></li>
+              <li>SSH key-only login, UFW firewall, automatic security updates</li>
+              <li>Bash scripts for deploy, health check and backup, scheduled with cron</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">AWS EC2</span><span class="tag">Docker</span><span class="tag">Bash</span><span class="tag">Security</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Intelligent Conveyor Belt -->
+        <article class="card project reveal delay-1">
+          <img src="images/project-conveyor.svg" alt="Illustration of a conveyor belt carrying boxes past a sensor" width="480" height="270">
+          <div class="project-body">
+            <h3>Intelligent Conveyor Belt</h3>
+            <p>An automated conveyor belt that moves items along its length and uses a sensor to check how full it is. When the belt is full, the system stops the motor automatically, so items do not pile up or fall off.</p>
+            <ul>
+              <li>Belt carries items automatically from one end to the other</li>
+              <li>Sensor detects when the belt is full</li>
+              <li>Motor stops on its own when the belt is full</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Sensors</span><span class="tag">Automation</span><span class="tag">Motor control</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Smart Parking Assistant -->
+        <article class="card project reveal delay-2">
+          <img src="images/project-parking.svg" alt="Illustration of parking spaces with red and green lights and a display board" width="480" height="270">
+          <div class="project-body">
+            <h3>Smart Parking Assistant</h3>
+            <p>A parking guidance system for places like shopping malls. Sensors detect whether each parking space is free or occupied, and a display screen shows drivers which spaces are available in each lane.</p>
+            <ul>
+              <li>Sensor on each space detects whether a car is parked</li>
+              <li>Green light above a free space, red light above an occupied one</li>
+              <li>Screen shows free and occupied spaces lane by lane</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Sensors</span><span class="tag">LED indicators</span><span class="tag">Display</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© Hamza Ghafoor · BS Robotics &amp; AI · The University of Lahore</span>
+      <span>Served by nginx in Docker · health check: <code>/health.txt</code></span>
+    </div>
+  </footer>
+
+</body>
+</html>

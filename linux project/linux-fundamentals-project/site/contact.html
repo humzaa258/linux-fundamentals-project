@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Page 4 of 4: Contact - public contact links only (no phone, no address) -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Hamza Ghafoor.">
+  <title>Contact | Hamza Ghafoor</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="HG logo">
+        <span>Hamza Ghafoor<small>robotics · ai · linux</small></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow reveal">contact</p>
+        <h1 class="reveal delay-1">Let's <span class="accent">connect</span></h1>
+        <p class="reveal delay-2">I am happy to talk about robotics, AI, Linux, internships and student projects. The best way to reach me is by email or through GitHub.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid grid-3">
+        <!-- Public contact links -->
+        <article class="card contact-card">
+          <div class="icon">@</div>
+          <div>
+            <h3>Email</h3>
+            <p><a href="mailto:hghafoor610@gmail.com">hghafoor610@gmail.com</a></p>
+          </div>
+        </article>
+
+        <article class="card contact-card">
+          <div class="icon">GH</div>
+          <div>
+            <h3>GitHub</h3>
+            <p><a href="https://github.com/humzaa258" target="_blank" rel="noopener">github.com/humzaa258</a></p>
+          </div>
+        </article>
+
+
+        <article class="card contact-card">
+          <div class="icon">⌂</div>
+          <div>
+            <h3>University</h3>
+            <p>Department of Intelligent Systems, Faculty of Information Technology, The University of Lahore</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="container" style="margin-top:2rem">
+        <p class="notice">
+          This website is public on the internet, so it intentionally contains no phone number,
+          home address, ID card number, password or key — only public contact links.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© Hamza Ghafoor · BS Robotics &amp; AI · The University of Lahore</span>
+      <span>Served by nginx in Docker · health check: <code>/health.txt</code></span>
+    </div>
+  </footer>
+
+</body>
+</html>

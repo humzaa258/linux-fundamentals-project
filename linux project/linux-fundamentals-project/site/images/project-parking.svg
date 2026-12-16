@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-labelledby="t">
+  <title id="t">Parking lane with red and green lights above each space and a display board</title>
+  <rect width="480" height="270" fill="#0b1220"/>
+  <!-- display board -->
+  <rect x="300" y="24" width="160" height="92" rx="8" fill="#060b15" stroke="#22d3ee" stroke-width="2"/>
+  <g font-family="Consolas, monospace" font-size="13">
+    <text x="314" y="48" fill="#22d3ee">PARKING STATUS</text>
+    <text x="314" y="72" fill="#34d399">LANE A  FREE: 2</text>
+    <text x="314" y="94" fill="#ef4444">LANE B  FULL</text>
+  </g>
+  <!-- parking spaces -->
+  <g stroke="#e6edf7" stroke-width="3">
+    <line x1="30" y1="150" x2="30" y2="250"/><line x1="110" y1="150" x2="110" y2="250"/>
+    <line x1="190" y1="150" x2="190" y2="250"/><line x1="270" y1="150" x2="270" y2="250"/>
+    <line x1="350" y1="150" x2="350" y2="250"/><line x1="430" y1="150" x2="430" y2="250"/>
+  </g>
+  <!-- lights above spaces -->
+  <circle cx="70" cy="135" r="9" fill="#ef4444"/>
+  <circle cx="150" cy="135" r="9" fill="#34d399"/>
+  <circle cx="230" cy="135" r="9" fill="#ef4444"/>
+  <circle cx="310" cy="135" r="9" fill="#34d399"/>
+  <circle cx="390" cy="135" r="9" fill="#ef4444"/>
+  <!-- cars (top view) in occupied spaces -->
+  <g fill="#17233d" stroke="#22d3ee" stroke-width="2">
+    <rect x="45" y="165" width="50" height="75" rx="12"/>
+    <rect x="205" y="165" width="50" height="75" rx="12"/>
+    <rect x="365" y="165" width="50" height="75" rx="12"/>
+  </g>
+  <g fill="#22d3ee" opacity=".5">
+    <rect x="52" y="175" width="36" height="14" rx="4"/>
+    <rect x="212" y="175" width="36" height="14" rx="4"/>
+    <rect x="372" y="175" width="36" height="14" rx="4"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="12" fill="#34d399" text-anchor="middle">
+    <text x="150" y="210">FREE</text><text x="310" y="210">FREE</text>
+  </g>
+</svg>

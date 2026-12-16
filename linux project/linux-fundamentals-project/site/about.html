@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Page 2 of 4: About - education, background and interests -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Hamza Ghafoor: education, background and interests.">
+  <title>About | Hamza Ghafoor</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="HG logo">
+        <span>Hamza Ghafoor<small>robotics · ai · linux</small></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow reveal">about me</p>
+        <h1 class="reveal delay-1">Learning to build <span class="accent">intelligent machines</span></h1>
+        <p class="reveal delay-2">
+          I am Hamza Ghafoor, a student of BS Robotics &amp; Artificial Intelligence at The University of Lahore.
+          I enjoy understanding how things work from the hardware up to the software, and I want to become
+          an engineer who can design a robot, train its AI, and deploy it reliably.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section class="section">
+      <div class="container grid grid-2">
+        <div>
+          <p class="eyebrow">education</p>
+          <h2>Education</h2>
+          <ul class="timeline">
+            <li>
+              <span class="when">2025 — present</span>
+              <h3>BS Robotics &amp; Artificial Intelligence (BSRAI)</h3>
+              <p>The University of Lahore · Department of Intelligent Systems, Faculty of Information Technology. Currently in the 4th semester.</p>
+            </li>
+            <li>
+              <span class="when">2022 — 2024</span>
+              <h3>Intermediate in Computer Science (ICS)</h3>
+              <p>Punjab College, Sahiwal</p>
+            </li>
+            <li>
+              <span class="when">2020 — 2022</span>
+              <h3>Matriculation</h3>
+              <p>The City School, Sahiwal</p>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="eyebrow">current coursework</p>
+          <h2>This semester</h2>
+          <div class="card">
+            <h3>Linux Fundamentals</h3>
+            <p>Instructor: Umaira Ahmad Sial. In this course I deployed this website on an AWS EC2 Ubuntu server inside a Docker container, hardened the server, and automated it with Bash scripts and cron.</p>
+            <div class="tags">
+              <span class="tag">Ubuntu</span><span class="tag">Bash</span><span class="tag">Docker</span><span class="tag">UFW</span><span class="tag">cron</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Interests ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">interests</p>
+          <h2>What interests me</h2>
+        </div>
+        <div class="grid grid-3">
+          <article class="card"><div class="icon">⚙</div><h3>Autonomous robots</h3><p>Mobile robots that can sense obstacles and find their own way.</p></article>
+          <article class="card"><div class="icon">◎</div><h3>Computer vision</h3><p>Teaching machines to understand images and video from cameras.</p></article>
+          <article class="card"><div class="icon">$_</div><h3>Linux &amp; DevOps</h3><p>Servers, containers and automation that keep software running.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills table (same skills as the home page, shown as a table) ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">skills</p>
+          <h2>Skills and where I use them</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Skill</th><th>What I use it for</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Linux (Ubuntu)</td><td>Working on the command line, users, permissions, processes and logs</td></tr>
+              <tr><td>Bash scripting</td><td>deploy.sh, healthcheck.sh and backup.sh for this website</td></tr>
+              <tr><td>Git &amp; GitHub</td><td>Version control and publishing this project</td></tr>
+              <tr><td>Docker</td><td>Packaging this website into an nginx:alpine image</td></tr>
+              <tr><td>AWS EC2</td><td>Running the Ubuntu server that hosts this site</td></tr>
+              <tr><td>Python</td><td>Programming for AI and robotics coursework</td></tr>
+              <tr><td>HTML &amp; CSS</td><td>Building the pages of this portfolio</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© Hamza Ghafoor · BS Robotics &amp; AI · The University of Lahore</span>
+      <span>Served by nginx in Docker · health check: <code>/health.txt</code></span>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+  <title id="t">HG logo - hexagon with circuit traces</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <polygon points="32,3 57,17.5 57,46.5 32,61 7,46.5 7,17.5" fill="#111a2e" stroke="url(#g)" stroke-width="3"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Consolas, monospace" font-size="20" font-weight="700" fill="#e6edf7">HG</text>
+  <g stroke="#22d3ee" stroke-width="1.6" fill="none" stroke-linecap="round">
+    <path d="M14 22 h6 l3 3"/>
+    <path d="M50 42 h-6 l-3 -3"/>
+  </g>
+  <circle cx="14" cy="22" r="2" fill="#fbbf24"/>
+  <circle cx="50" cy="42" r="2" fill="#fbbf24"/>
+</svg>

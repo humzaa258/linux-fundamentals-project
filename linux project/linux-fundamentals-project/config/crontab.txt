@@ -1,0 +1,15 @@
+# Crontab entries for the portfolio server (user: ubuntu).
+# Install with:  crontab -e   then paste the two lines below, save and exit.
+# Check with:    crontab -l
+#
+# Format: minute hour day-of-month month day-of-week   command
+#
+# Note: EC2 servers use UTC time by default. 02:00 UTC = 07:00 in Pakistan.
+# To make 02:00 mean 02:00 Pakistan time, first run:
+#   sudo timedatectl set-timezone Asia/Karachi && sudo systemctl restart cron
+
+# Health check every 5 minutes
+*/5 * * * * /home/ubuntu/linux-fundamentals-project/scripts/healthcheck.sh >> /home/ubuntu/logs/cron-healthcheck.log 2>&1
+
+# Backup of the website every night at 02:00
+0 2 * * * /home/ubuntu/linux-fundamentals-project/scripts/backup.sh >> /home/ubuntu/logs/cron-backup.log 2>&1

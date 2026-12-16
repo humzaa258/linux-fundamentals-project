@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" role="img" aria-labelledby="title desc">
+  <title id="title">Robotic arm illustration</title>
+  <desc id="desc">A line-art industrial robot arm on a blueprint grid, holding a small cube, with a neural network diagram in the corner.</desc>
+  <defs>
+    <linearGradient id="arm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#24324f" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="320" rx="12" fill="#0b1220"/>
+  <rect width="400" height="320" rx="12" fill="url(#grid)" opacity=".7"/>
+
+  <!-- floor -->
+  <line x1="30" y1="280" x2="370" y2="280" stroke="#24324f" stroke-width="2"/>
+
+  <!-- base -->
+  <rect x="70" y="250" width="110" height="30" rx="6" fill="#17233d" stroke="#22d3ee" stroke-width="2"/>
+  <rect x="100" y="228" width="50" height="24" rx="4" fill="#17233d" stroke="#22d3ee" stroke-width="2"/>
+
+  <!-- lower arm -->
+  <g>
+    <line x1="125" y1="228" x2="175" y2="128" stroke="url(#arm)" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="125" cy="228" r="15" fill="#111a2e" stroke="#fbbf24" stroke-width="3"/>
+    <circle cx="125" cy="228" r="4" fill="#fbbf24"/>
+  </g>
+
+  <!-- upper arm -->
+  <g>
+    <line x1="175" y1="128" x2="275" y2="150" stroke="url(#arm)" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="175" cy="128" r="14" fill="#111a2e" stroke="#fbbf24" stroke-width="3"/>
+    <circle cx="175" cy="128" r="4" fill="#fbbf24"/>
+  </g>
+
+  <!-- wrist and gripper -->
+  <circle cx="275" cy="150" r="10" fill="#111a2e" stroke="#fbbf24" stroke-width="3"/>
+  <line x1="275" y1="160" x2="275" y2="185" stroke="#22d3ee" stroke-width="8" stroke-linecap="round"/>
+  <path d="M262 185 h26 M262 185 v20 M288 185 v20" stroke="#22d3ee" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- object being picked -->
+  <rect x="266" y="205" width="18" height="18" rx="3" fill="#fbbf24" opacity=".9"/>
+  <line x1="275" y1="225" x2="275" y2="278" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="4 5"/>
+
+  <!-- small neural network (AI) -->
+  <g transform="translate(300 40)" stroke="#24324f" stroke-width="1.5">
+    <line x1="0" y1="10" x2="35" y2="0"/><line x1="0" y1="10" x2="35" y2="25"/><line x1="0" y1="10" x2="35" y2="50"/>
+    <line x1="0" y1="40" x2="35" y2="0"/><line x1="0" y1="40" x2="35" y2="25"/><line x1="0" y1="40" x2="35" y2="50"/>
+    <line x1="35" y1="0" x2="70" y2="25"/><line x1="35" y1="25" x2="70" y2="25"/><line x1="35" y1="50" x2="70" y2="25"/>
+    <g stroke="none">
+      <circle cx="0" cy="10" r="6" fill="#22d3ee"/><circle cx="0" cy="40" r="6" fill="#22d3ee"/>
+      <circle cx="35" cy="0" r="6" fill="#fbbf24"/><circle cx="35" cy="25" r="6" fill="#fbbf24"/><circle cx="35" cy="50" r="6" fill="#fbbf24"/>
+      <circle cx="70" cy="25" r="6" fill="#34d399"/>
+    </g>
+  </g>
+
+  <!-- annotation labels (blueprint style) -->
+  <g font-family="Consolas, monospace" font-size="11" fill="#94a3b8">
+    <text x="30" y="40">AXIS-1  θ=62°</text>
+    <text x="30" y="56">AXIS-2  θ=-12°</text>
+    <text x="30" y="72" fill="#34d399">STATUS  OK</text>
+  </g>
+</svg>
