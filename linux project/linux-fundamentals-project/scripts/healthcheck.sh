@@ -71,3 +71,6 @@ else
     echo "FAIL: $URL answered with HTTP $STATUS (curl exit code $CURL_EXIT). Is the container running? Try: docker ps" >&2
     exit 1
 fi
+
+# This script checks the website health and records the HTTP response.
+# Exit code 0 indicates success, while 1 indicates a health check failure.
