@@ -298,3 +298,12 @@ crontab -l
 tail -5 ~/logs/healthcheck.log
 ls -l ~/backups
 ```
+## Additional Security Measures
+
+- Disabled unnecessary multipathd service.
+- Configured automatic security updates.
+- Restricted SSH login attempts to 3.
+- Disabled X11 forwarding.
+- Enabled UFW firewall with default deny incoming policy.
+- Allowed only required SSH and HTTP traffic.
+- Reviewed open network ports using ss.
